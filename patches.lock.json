@@ -1,5 +1,5 @@
 {
-    "_hash": "614001017311187b81bf22ea1b925a25ebf3695e19a5e6692b56a68209b602ca",
+    "_hash": "5b16e2451671222543e4393a352e517d8ba1ef4b3bb04f1796bcfa8062dbbf5a",
     "patches": {
         "drupal/core": [
             {
@@ -121,18 +121,6 @@
                 "description": "Type Error - #3496656",
                 "url": "PATCHES/social_auth-type-error-3496656.patch",
                 "sha256": "3640ab58ebe8cc368dd9945ad38ee42ce09cfa5873167778e28fc19c4d16572d",
-                "depth": 1,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            }
-        ],
-        "drupal/username_enumeration_prevention": [
-            {
-                "package": "drupal/username_enumeration_prevention",
-                "description": "Avoid leaking the path via Drupal.settings json",
-                "url": "PATCHES/username_enumeration_prevention-user-login-block-form-3312288.patch",
-                "sha256": "d69c3af6d81a028ee001324682c5ddce14124632b4a83e240cd2f838905ede87",
                 "depth": 1,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"
