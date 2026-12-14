@@ -1,5 +1,5 @@
 {
-    "_hash": "b878ef0175da7f7bb57e06d5f8db93cf04170d97675fb79e70c1ab1a115304e8",
+    "_hash": "0d92bc37c922c203ffcb7752ef81fd80cfb2733a86cf22fe7adc80457326c93f",
     "patches": {
         "drupal/core": [
             {
@@ -144,7 +144,7 @@
                 "package": "drupal/viewsreference",
                 "description": "[#3585918] Block titles have disappeared",
                 "url": "https://git.drupalcode.org/project/viewsreference/-/merge_requests/104.diff",
-                "sha256": "9d46a5954e9173ceaf6f7570244457eb58ac200ffdd58dc9bf03e5580f156cf7",
+                "sha256": "b905cccb26073f3c16431b6cedaf4a5d67d1f93406a335bb675ba5783f3bfb03",
                 "depth": 1,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"
