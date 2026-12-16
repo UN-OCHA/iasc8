@@ -78,6 +78,7 @@
         "drupal/stable": "^2.0",
         "drupal/stage_file_proxy": "^3",
         "drupal/tablefield": "^3.0.0-beta2",
+        "drupal/text_with_summary": "^1.0",
         "drupal/token": "^1.5",
         "drupal/token_filter": "^2.0",
         "drupal/twig_tweak": "^3.2",
