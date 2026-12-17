@@ -175,15 +175,15 @@ class HeroController extends ControllerBase implements ContainerInjectionInterfa
             $links['revert'] = [
               'title' => $this->t('Revert'),
               'url' => $has_translations ?
-              Url::fromRoute('entity.hero.translation_revert', [
-                'hero' => $hero->id(),
-                'hero_revision' => $vid,
-                'langcode' => $langcode,
-              ]) :
-              Url::fromRoute('entity.hero.revision_revert', [
-                'hero' => $hero->id(),
-                'hero_revision' => $vid,
-              ]),
+                Url::fromRoute('entity.hero.translation_revert', [
+                  'hero' => $hero->id(),
+                  'hero_revision' => $vid,
+                  'langcode' => $langcode,
+                ]) :
+                Url::fromRoute('entity.hero.revision_revert', [
+                  'hero' => $hero->id(),
+                  'hero_revision' => $vid,
+                ]),
             ];
           }
 

@@ -288,6 +288,9 @@
     "unocha/file_checker": {
         "version": "dev-8.x-1.x"
     },
+    "vincentlanglet/twig-cs-fixer": {
+        "version": "4.2.0"
+    },
     "wikimedia/composer-merge-plugin": {
         "version": "v2.0.1"
     }
