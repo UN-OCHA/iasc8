@@ -94,6 +94,7 @@ content:
     weight: 5
     region: content
 hidden:
+  created: true
   langcode: true
   og_user_node: true
   realname: true
